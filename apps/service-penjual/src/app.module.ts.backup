@@ -1,0 +1,9 @@
+﻿import { Module } from '@nestjs/common';
+import { PenjualController } from './penjual/penjual.controller';
+
+@Module({
+  imports: [],
+  controllers: [PenjualController],
+  providers: [],
+})
+export class AppModule { }

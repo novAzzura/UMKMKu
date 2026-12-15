@@ -1,8 +1,48 @@
 {
   "$schema": "https://json.schemastore.org/nest-cli",
   "collection": "@nestjs/schematics",
-  "sourceRoot": "src",
+  "monorepo": true,
+  "root": "apps/api-gateway",
+  "sourceRoot": "apps/api-gateway/src",
   "compilerOptions": {
     "deleteOutDir": true
+  },
+  "projects": {
+    "api-gateway": {
+      "type": "application",
+      "root": "apps/api-gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/api-gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/api-gateway/tsconfig.app.json"
+      }
+    },
+    "service-produk": {
+      "type": "application",
+      "root": "apps/service-produk",
+      "entryFile": "main",
+      "sourceRoot": "apps/service-produk/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/service-produk/tsconfig.app.json"
+      }
+    },
+    "service-penjual": {
+      "type": "application",
+      "root": "apps/service-penjual",
+      "entryFile": "main",
+      "sourceRoot": "apps/service-penjual/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/service-penjual/tsconfig.app.json"
+      }
+    },
+    "service-pesanan": {
+      "type": "application",
+      "root": "apps/service-pesanan",
+      "entryFile": "main",
+      "sourceRoot": "apps/service-pesanan/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/service-pesanan/tsconfig.app.json"
+      }
+    }
   }
 }
