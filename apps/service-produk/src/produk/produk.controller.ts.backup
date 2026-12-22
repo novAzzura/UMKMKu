@@ -1,0 +1,14 @@
+import { Controller } from '@nestjs/common';
+import { MessagePattern } from '@nestjs/microservices';
+
+@Controller()
+export class ProdukController {
+    @MessagePattern('produk.health')
+    checkHealth() {
+        return {
+            service: 'service-produk',
+            status: 'aktif',
+            message: 'Service Produk berhasil menerima komunikasi TCP',
+        };
+    }
+}

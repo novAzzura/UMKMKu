@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS umkmku_produk_db;
+CREATE DATABASE IF NOT EXISTS umkmku_penjual_db;
+CREATE DATABASE IF NOT EXISTS umkmku_pesanan_db;
